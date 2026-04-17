@@ -1,0 +1,48 @@
+📈 PRICE ACTION CLASIC
+
+Price Action Trading
+
+🧭 1. MARKET STRUCTURE (CLASIC)
+Higher High (HH)
+Higher Low (HL)
+Lower High (LH)
+Lower Low (LL)
+Trend (Uptrend / Downtrend / Sideways)
+🧱 2. NIVELURI (STRUCTURE BASED)
+Support
+Resistance
+Breakout Level
+Previous High / Low
+Swing High / Swing Low
+📊 3. CANDLESTICK PATTERNS
+Pin Bar (Pin Candle)
+Engulfing (Bullish / Bearish)
+Doji
+Inside Bar
+Rejection Candle
+Breakout Candle
+🔄 4. STRATEGII PRICE ACTION
+Break & Retest
+Support/Resistance Bounce
+Trend Continuation
+Trend Reversal
+Fake Breakout (False Break)
+⚡ 5. ENTRY LOGIC (CUM SCRII CONFLUENȚA)
+BUY:
+
+HL → support → bullish engulfing → retest → buy
+
+SELL:
+
+LH → resistance → bearish rejection → retest → sell
+
+🧠 6. IDEEA PRINCIPALĂ
+
+Price Action =
+👉 “citești doar structura + lumânările”
+
+FĂRĂ:
+
+lichiditate complexă
+order blocks
+manipulare instituțională

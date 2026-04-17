@@ -1,0 +1,104 @@
+Perfect — îți dau SMC ca “limbaj de trader”, exact cum notezi confluentele, fără explicații inutile.
+
+Lucrăm pe Smart Money Concepts (SMC).
+
+📘 SMC – STRUCTURA COMPLETĂ (DENUMIRI + CONFLUENȚE)
+🧭 1. MARKET STRUCTURE (STRUCTURA PIEȚEI)
+BOS (Break of Structure)
+CHoCH (Change of Character)
+MSS (Market Structure Shift)
+HH (Higher High)
+HL (Higher Low)
+LH (Lower High)
+LL (Lower Low)
+Range (Consolidation / Sideways)
+💧 2. LIQUIDITY (FOARTE IMPORTANT ÎN SMC)
+Buy Side Liquidity (BSL)
+Sell Side Liquidity (SSL)
+Equal Highs (EQH)
+Equal Lows (EQL)
+Internal Liquidity
+External Liquidity
+Liquidity Sweep
+Liquidity Grab
+Stop Hunt
+Inducement
+📦 3. ZONE DE EXECUȚIE (PD ZONES / AREAS)
+Order Block (OB)
+Bullish OB
+Bearish OB
+Breaker Block
+Mitigation Block
+Rejection Block
+Fair Value Gap (FVG)
+Inverse FVG (IFVG)
+Imbalance (IMB)
+Inefficiency
+📊 4. PREMIUM / DISCOUNT MODEL
+Premium Zone (sell area)
+Discount Zone (buy area)
+Equilibrium (50%)
+Dealing Range High (DRH)
+Dealing Range Low (DRL)
+⚡ 5. ENTRY CONCEPTS (CUM INTRI ÎN TRADE)
+Entry on Order Block
+Entry on FVG
+Entry on Mitigation
+Breaker Entry
+OTE (Optimal Trade Entry)
+Retracement Entry
+Continuation Entry
+🔄 6. STRUCTURE → LIQUIDITY FLOW (LOGICA SMC)
+Liquidity Run
+Manipulation Phase
+Distribution Phase
+Accumulation Phase
+Expansion Phase
+Displacement
+⏱ 7. TIMING / CONTEXT (FOARTE FOLOSIT)
+Killzone (London / New York)
+Session High / Low
+Asian Range
+Daily High / Low
+Weekly High / Low
+HTF Bias (Higher Timeframe Bias)
+🧠 8. CORE SMC CONCEPTS (MENTAL MODEL)
+Smart Money
+Institutional Order Flow
+Market Maker Model
+Inducement
+Liquidity Engineering
+Stop Run Algorithm (conceptual)
+🎯 9. CONFLUENȚE SMC (CUM LE SCRII EXACT)
+🔵 BUY SETUP (model standard)
+
+SSL sweep → CHoCH bullish → displacement → bullish OB / FVG → discount → entry
+
+🔴 SELL SETUP (model standard)
+
+BSL sweep → CHoCH bearish → displacement → bearish OB / FVG → premium → entry
+
+📌 10. “FORMULA PERFECTĂ” SMC (FOARTE IMPORTANT)
+
+Un trader SMC bun notează mereu:
+
+Liquidity → Structure → Inducement → Displacement → PD Array → Entry
+
+🧱 11. DIFERENȚA FAȚĂ DE ICT (pe scurt)
+SMC = mai simplu, mai “curat”
+ICT = mai detaliat (timing, killzones, modele avansate)
+SMC = execuție rapidă
+ICT = analiză profundă
+🔥 CUM ARATĂ UN TRADE PERFECT NOTAT
+EXEMPLU BUY:
+
+EQ lows → SSL sweep → CHoCH → bullish displacement → bullish FVG → discount → NY session → buy
+
+EXEMPLU SELL:
+
+EQ highs → BSL sweep → CHoCH → bearish displacement → bearish OB → premium → sell
+
+⚠️ IDEEA CHEIE
+
+SMC NU este o strategie separată complet — este:
+👉 o versiune simplificată a logicii ICT

@@ -1,0 +1,400 @@
+/* Onboarding.css — Premium dark design */
+
+.ob-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  background-image:
+    radial-gradient(ellipse at 50% -10%, #e8b84b0d 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, #e8b84b06 0%, transparent 50%);
+  padding: 40px 20px;
+}
+
+.ob-box {
+  width: 100%;
+  max-width: 560px;
+}
+
+.ob-logo {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+/* ── PROGRESS ── */
+.ob-progress {
+  margin-bottom: 40px;
+}
+
+.ob-progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.ob-progress-bar {
+  height: 2px;
+  background: var(--border);
+  border-radius: 1px;
+  margin-bottom: 12px;
+}
+
+.ob-progress-fill {
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), #e8b84b);
+  border-radius: 1px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ob-steps-dots {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.ob-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--border);
+  transition: all 0.3s;
+}
+
+.ob-dot.done { background: var(--accent); opacity: 0.5; }
+.ob-dot.active { background: var(--accent); width: 20px; border-radius: 3px; }
+
+/* ── STEP HEADER ── */
+.ob-step-header {
+  margin-bottom: 28px;
+}
+
+.ob-step-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 0.2em;
+  margin-bottom: 8px;
+}
+
+.ob-step-title {
+  font-family: var(--font-body);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.ob-step-subtitle {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ── GRIDS ── */
+.ob-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.ob-grid-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+/* ── BIG CARDS ── */
+.ob-big-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.ob-big-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.ob-big-card.active {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.ob-big-card-icon {
+  font-size: 22px;
+  min-width: 32px;
+  text-align: center;
+}
+
+.ob-big-card-content {
+  flex: 1;
+}
+
+.ob-big-card-label {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.ob-big-card-sub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+.ob-big-card-desc {
+  font-family: var(--font-body);
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.ob-big-card-check {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ── PAIRS ── */
+.ob-pairs-section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.ob-pairs-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.ob-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ── CHIPS ── */
+.ob-chip {
+  padding: 6px 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.ob-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+.ob-chip.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+.ob-chip.required { border-color: var(--accent); color: var(--accent); opacity: 0.6; cursor: default; }
+
+/* ── YES/NO ── */
+.ob-yesno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.ob-yn-btn {
+  padding: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ob-yn-btn:hover, .ob-yn-btn.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-dim);
+}
+
+/* ── RISK ── */
+.ob-risk-section {
+  margin-bottom: 24px;
+}
+
+.ob-risk-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+
+/* ── TRACK FIELDS ── */
+.ob-track-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.ob-track-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: all 0.15s;
+  position: relative;
+}
+
+.ob-track-btn:hover, .ob-track-btn.active {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.ob-track-btn.required {
+  border-color: var(--accent);
+  opacity: 0.7;
+  cursor: default;
+}
+
+.ob-track-icon { font-size: 16px; }
+.ob-track-label { font-family: var(--font-body); font-size: 12px; color: var(--text-primary); flex: 1; }
+.ob-track-check { font-family: var(--font-mono); font-size: 12px; color: var(--accent); font-weight: 600; }
+
+/* ── PROBLEMS ── */
+.ob-problem-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+  position: relative;
+}
+
+.ob-problem-btn:hover { border-color: #f59e0b; color: #f59e0b; background: #f59e0b0d; }
+.ob-problem-btn.active { border-color: #f59e0b; color: #f59e0b; background: #f59e0b0d; }
+.ob-check { margin-left: auto; font-weight: 600; }
+
+/* ── NAVIGATION ── */
+.ob-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 32px;
+  gap: 12px;
+}
+
+.ob-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.ob-back {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 12px;
+  padding: 10px 16px;
+}
+
+.ob-back:hover { border-color: var(--text-secondary); color: var(--text-secondary); background: transparent; }
+
+.ob-skip {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: none;
+  padding: 0;
+}
+
+.ob-skip:hover { color: var(--text-secondary); background: transparent; border: none; }
+
+.ob-next {
+  padding: 11px 24px;
+  font-size: 13px;
+}
+
+/* ── MISC ── */
+.ob-note {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--text-secondary);
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.ob-error {
+  background: #ff4b4b11;
+  border: 1px solid #ff4b4b44;
+  color: var(--red);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}

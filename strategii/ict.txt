@@ -1,0 +1,177 @@
+regulă — vrei “limbajul pur ICT”, exact cum ar nota un trader disciplinat care urmează metodologia Inner Circle Trader (ICT). Mai jos ai un glosar complet, cu denumirile corecte, fără explicații lungi — exact cum apar în notițe profesionale.
+
+📘 ICT – LISTA COMPLETĂ DE TERMENI / CONCEPTE
+🧭 MARKET STRUCTURE
+BOS (Break of Structure)
+CHoCH (Change of Character)
+MSS (Market Structure Shift)
+Dealing Range
+External Range Liquidity
+Internal Range Liquidity
+💧 LIQUIDITY
+BSL (Buy Side Liquidity)
+SSL (Sell Side Liquidity)
+EQH (Equal Highs)
+EQL (Equal Lows)
+Relative Equal Highs / Lows
+Liquidity Pool
+Liquidity Void
+Liquidity Sweep
+Liquidity Grab
+Stop Hunt
+Engineered Liquidity
+📦 PD ARRAYS (PRICE DELIVERY ARRAYS)
+Order Block (OB)
+Bullish Order Block
+Bearish Order Block
+Mitigation Block
+Breaker Block
+Rejection Block
+Propulsion Block
+Fair Value Gap (FVG)
+Inverse Fair Value Gap (IFVG)
+Consequent Encroachment (CE)
+Balanced Price Range (BPR)
+Volume Imbalance (VI)
+Opening Gap
+Liquidity Void
+📊 PREMIUM / DISCOUNT
+Premium Array
+Discount Array
+Equilibrium (50%)
+Dealing Range High
+Dealing Range Low
+🎯 ENTRY MODELS
+OTE (Optimal Trade Entry)
+ICT Entry Pattern (ex: MSS + FVG)
+Breaker Entry
+Mitigation Entry
+FVG Entry
+OB Entry
+Turtle Soup
+Turtle Soup + ICT
+Judas Swing
+Silver Bullet Setup
+⏱ TIME & SESSIONS
+Asian Session
+London Session
+New York Session
+Asian Range
+Session High / Low
+London Killzone
+New York Killzone
+London Close Killzone
+Daily Bias
+Weekly Bias
+Monthly Bias
+🔄 PRICE ACTION CONCEPTS
+Displacement
+Expansion
+Retracement
+Repricing
+Inefficiency
+Imbalance
+🧠 SMART MONEY CONCEPTS (ICT CORE)
+Smart Money
+Institutional Order Flow
+Accumulation
+Distribution
+Manipulation
+Expansion
+Inducement
+SMT Divergence (Smart Money Technique)
+PD Array Confluence
+📈 SMT (INTERMARKET CONCEPT)
+SMT Divergence
+SMT Confirmation
+📅 HIGH PROBABILITY CONTEXT
+High Probability Setup
+Confluence
+Narrative
+🧾 EXECUTION TERMINOLOGY
+Entry
+Stop Loss (SL)
+Take Profit (TP)
+Partial
+Risk Management (RM)
+R:R (Risk to Reward)
+⚠️ OBSERVAȚIE IMPORTANTĂ
+
+Un trader ICT “curat” nu folosește toți termenii simultan, ci notează ceva de genul:
+
+“SSL sweep → MSS → bullish FVG (discount) → NY Killzone → entry”
+
+Asta este forma standard, profesională.
+
+Dacă vrei, următorul pas util ar fi:
+
+să-ți dau template exact de jurnal ICT (cum scriu traderii buni)
+sau să-ți arăt cum se combină corect conceptele (nu doar lista)
+
+Spune-mi 👍
+
+asta e structura ICT ,denumirile , de ex vreau sa notez o confluenta, unde a ajuns pretul si de acolo iau buy sau sell ,astea sunt ce mi ai dat tu ?
+
+Scurt: DA — ce ți-am dat sunt denumirile corecte, dar un trader ICT “curat” NU le scrie ca listă, ci le combină într-o propoziție logică (narrative).
+
+În Inner Circle Trader (ICT) contează cum le legi, nu doar cum se numesc.
+
+🧠 Cum notează un trader ICT o CONFLUENȚĂ
+
+Nu scrii:
+
+“FVG, OB, MSS, SSL…”
+
+Ci scrii exact așa 👇
+
+✅ MODEL STANDARD (BUY)
+
+SSL sweep → MSS bullish → displacement → bullish FVG (discount) → entry
+
+✅ MODEL STANDARD (SELL)
+
+BSL sweep → MSS bearish → displacement → bearish FVG (premium) → entry
+
+🔑 CE ÎNSEAMNĂ ASTA PRACTIC (foarte important)
+
+Când zici:
+👉 „unde a ajuns prețul și iau buy/sell”
+
+Tu de fapt trebuie să identifici 4 lucruri:
+
+1. 💧 Lichiditate
+A luat SSL sau BSL?
+2. 🔄 Schimbare structură
+Ai MSS / CHoCH?
+3. ⚡ Impuls
+Există displacement (mișcare puternică)?
+4. 📦 Zonă de intrare
+Prețul revine în:
+FVG
+Order Block
+BPR
+📌 EXEMPLU REAL (cum ai scrie tu)
+BUY:
+
+“Price swept SSL → MSS bullish on M5 → displacement → retrace în bullish FVG → NY Killzone → buy”
+
+SELL:
+
+“BSL taken → MSS bearish → displacement → retrace în bearish OB → sell”
+
+❗ CE AI TU ACUM vs CE ÎȚI TREBUIE
+
+✔ Ai:
+
+Denumirile (corect)
+
+❗ Îți lipsește:
+
+ordinea logică (flow-ul)
+🔥 REGULA DE AUR ICT
+
+Ordinea corectă este mereu:
+
+Liquidity → Structure → Displacement → PD Array → Entry
+
+Dacă nu ai toate astea = nu e setup ICT complet

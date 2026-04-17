@@ -1,0 +1,103 @@
+celelalt
+
+Perfect — îți dau Supply & Demand ca “limbaj de trader”, exact în stilul în care notezi confluentele (ca la ICT/SMC), doar denumiri + structuri.
+
+Lucrăm pe Supply and Demand Trading.
+
+📘 SUPPLY & DEMAND – STRUCTURA COMPLETĂ (LIMBAJ DE TRADER)
+🟢 1. DEMAND (BUY ZONES)
+📦 Tipuri de Demand:
+Demand Zone
+Fresh Demand
+Original Demand
+Untested Demand
+Unmitigated Demand
+Higher Timeframe Demand (HTF Demand)
+📊 MODELE DE DEMAND (CUM SE FORMEAZĂ)
+RBR (Rally – Base – Rally)
+DBR (Drop – Base – Rally)
+⚡ CONDIȚII DE CALITATE:
+Strong Impulse Move (departure)
+Narrow Base
+No return / Fresh zone
+Imbalance after base
+High momentum rally
+🔴 2. SUPPLY (SELL ZONES)
+📦 Tipuri de Supply:
+Supply Zone
+Fresh Supply
+Original Supply
+Untested Supply
+Unmitigated Supply
+Higher Timeframe Supply (HTF Supply)
+📊 MODELE DE SUPPLY:
+DBD (Drop – Base – Drop)
+RBD (Rally – Base – Drop)
+⚡ CONDIȚII DE CALITATE:
+Strong bearish impulse
+Clean departure
+Fresh zone
+Imbalance created
+No mitigation yet
+🧱 3. STRUCTURA ZONEI (FOARTE IMPORTANT)
+Base (consolidare)
+Impulse leg (mișcare puternică)
+Departure (plecare agresivă)
+Return (retest)
+Mitigation (testare zonă)
+💧 4. LIQUIDITY CONTEXT (FOLOSIT ÎMPREUNĂ CU S&D)
+Buy Side Liquidity (BSL)
+Sell Side Liquidity (SSL)
+Equal Highs (EQH)
+Equal Lows (EQL)
+Liquidity Sweep
+Stop Hunt
+📊 5. PREMIUM / DISCOUNT (FILTRU DE INTRARE)
+Premium Zone (sell area)
+Discount Zone (buy area)
+Equilibrium (50%)
+Range High
+Range Low
+⚡ 6. ENTRY MODELS (CUM INTRI EFECTIV)
+Touch Entry (first touch reaction)
+Confirmation Entry (rejection candle)
+Limit Order Entry
+Mitigation Entry
+Retest Entry
+Continuation Entry
+🔄 7. CONFLUENȚE SUPPLY & DEMAND (CUM LE NOTEZI EXACT)
+🟢 BUY SETUP (MODEL PROFESIONAL)
+
+HTF Demand → DBR structure → fresh demand zone → discount → liquidity sweep → buy
+
+🔴 SELL SETUP (MODEL PROFESIONAL)
+
+HTF Supply → RBD structure → fresh supply zone → premium → liquidity grab → sell
+
+🧠 8. FORMULA DE BAZĂ (FOARTE IMPORTANT)
+
+Un trader bun scrie mereu:
+
+HTF level → Structure → Fresh zone → Liquidity context → Entry
+
+📌 9. CE DEFINEȘTE O ZONĂ “BUNĂ”
+🟢 Demand bun:
+plecare rapidă în sus
+bază mică
+fără retest
+dezechilibru (imbalance)
+🔴 Supply bun:
+plecare rapidă în jos
+bază mică
+fără retest
+impuls puternic
+🔥 10. DIFERENȚA FAȚĂ DE SMC / ICT
+SMC/ICT	Supply & Demand
+structural + liquidity	zone pure
+logică complexă	logică simplă
+context complet	reacție la zonă
+timing important	mai flexibil
+🎯 IDEEA CENTRALĂ
+
+Supply & Demand =
+👉 “unde instituțiile au creat dezechilibru”
